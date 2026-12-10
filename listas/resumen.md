@@ -1,13 +1,13 @@
-# Resumen (2026-12-09 20:02 UTC)
+# Resumen (2026-12-10 22:00 UTC)
 
 | Lista | Modo | Revisados | Funcionan | Dudosos | Caídos | Publicados |
 |---|---|---|---|---|---|---|
-| brasil_m3ucl | tolerante | 63 | 29 | 13 | 21 | 42 |
+| brasil_m3ucl | tolerante | 63 | 30 | 13 | 20 | 43 |
 | mexico_lg | tolerante | 207 | 186 | 17 | 4 | 203 |
-| espanol | tolerante | 2462 | 1812 | 354 | 296 | 2166 |
-| peliculas | tolerante | 739 | 540 | 155 | 44 | 695 |
-| portugues | tolerante | 468 | 305 | 124 | 39 | 429 |
-| clasicos | tolerante | 88 | 79 | 6 | 3 | 85 |
+| espanol | tolerante | 2463 | 1802 | 354 | 307 | 2156 |
+| peliculas | tolerante | 735 | 529 | 170 | 36 | 699 |
+| portugues | tolerante | 468 | 302 | 130 | 36 | 432 |
+| clasicos | tolerante | 88 | 78 | 6 | 4 | 84 |
 | free_tv | tolerante | 66 | 43 | 11 | 12 | 54 |
 | pluto_mx | tolerante | 22 | 22 | 0 | 0 | 22 |
 | pluto_ar | tolerante | 21 | 21 | 0 | 0 | 21 |
