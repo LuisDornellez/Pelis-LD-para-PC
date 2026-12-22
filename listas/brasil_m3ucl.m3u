@@ -9,6 +9,8 @@ https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8?PlaylistM3UC
 https://stmv1.srvif.com/classique/classique/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1718" tvg-name="Kanade Brasil" tvg-logo="https://cdn.m3u.cl/logo/1718_Kanade_Brasil.png", Kanade Brasil | BR
 https://streams.kanade.cl/webtv/kanadebr/index.m3u8?token=D3m0M3UCLWeb&PlaylistM3UCL
+#EXTINF:-1 tvg-id="583" tvg-name="Rede Brasil de Televisao" tvg-logo="https://cdn.m3u.cl/logo/583_Rede_Brasil_de_Televisao.png", Rede Brasil de Televisao | BR
+https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1307" tvg-name="Rede Mundo TV" tvg-logo="https://cdn.m3u.cl/logo/1307_Rede_Mundo_TV.png", Rede Mundo TV | BR
 https://stream.cdn.provider.play.virtual.tv.br/REDEMUNDOSP/index.fmp4.m3u8?token=TOP2929&PlaylistM3UCL
 #EXTINF:-1 tvg-id="551" tvg-name="TV Água Boa" tvg-logo="https://cdn.m3u.cl/logo/551_TV_Agua_Boa.png", TV Água Boa | BR
